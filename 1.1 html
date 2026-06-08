@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Bài tập 1</title>
+</head> 
+<body>
+    <h1> TẬP THƠ TÌNH XUÂN DIỆU</h1>
+    <p><a href="1.Cảm xúc">1. Cảm xúc</a></p>
+    <p><a href="2.Vội vàng">2. Vội vàng</a></p>
+    <h2 id="1.Cảm xúc">CẢM XÚC</h2>
+    <p><i>Làm thi sĩ, nghĩa là ru vơia gió<br>
+    Mơ theo trăng , và vơ vẩn cùng mây<br>
+    Để linh hồn ràng buộc bởi muôn dây<br>
+    Hay chia sẻ bởi trăm tình yêu mến<br>
+
+    Đây là quán tha hồ muôn khách đến<br>
+    Đây là bình thu hợp trí muôn hương<br>
+    Đây là vườn chim nhả hạt mười phương<br>
+    Hoa mật ngọt chen giao cùng đất tộc<br>
+    ...
+    </i></p>
+    <hr>
+    <h2 id="2.Vội vàng">VỘI VÀNG</h2>
+    <p><i>Tôi muốn tắt nắng đi<br>
+    Cho mầu đừng nhạt mất;<br>
+     Tôi muốn buộc giói lại<br>
+    Cho hương đừng bay đai<br></i></p>
+
+    
+
+    
+</body>
+</html>
+
+
+   
